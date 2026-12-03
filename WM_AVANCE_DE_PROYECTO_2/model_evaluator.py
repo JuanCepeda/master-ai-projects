@@ -68,6 +68,13 @@ class ModelEvaluator:
             "test_samples": int(len(y_test)),
         }
 
+        comparison_path = os.path.join(self.models_dir, "model_comparison.json")
+        if os.path.exists(comparison_path):
+            with open(comparison_path, "r", encoding="utf-8") as f:
+                comparison_data = json.load(f)
+            metrics["model_comparison"] = comparison_data.get("configurations", {})
+            metrics["selected_model"] = comparison_data.get("selected_model")
+
         print("\n" + "=" * 60)
         print("EVALUACIÓN DEL CLASIFICADOR DE SENTIMIENTO (MÓDULO 6)")
         print("=" * 60)
@@ -76,6 +83,13 @@ class ModelEvaluator:
         print(f"Precisión Ponderada:           {metrics['precision_weighted']:.2%}")
         print(f"Sensibilidad (Recall):         {metrics['recall_weighted']:.2%}")
         print(f"F1-Score Ponderado:            {metrics['f1_weighted']:.2%}")
+        if metrics.get("selected_model"):
+            print(f"Configuración seleccionada:    {metrics['selected_model']}")
+            for name, scores in metrics.get("model_comparison", {}).items():
+                print(
+                    f"  {name}: Accuracy={scores['accuracy']:.2%}, "
+                    f"F1 ponderado={scores['f1_weighted']:.2%}"
+                )
         print("\nReporte detallado por categoría:")
         print(classification_report(y_test, y_pred, zero_division=0))
 

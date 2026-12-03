@@ -1,0 +1,19 @@
+{
+    "configurations": {
+        "logistic_regression_balanced": {
+            "accuracy": 0.7,
+            "precision_weighted": 0.7069,
+            "recall_weighted": 0.7,
+            "f1_weighted": 0.7021,
+            "test_samples": 100
+        },
+        "logistic_regression_unbalanced": {
+            "accuracy": 0.72,
+            "precision_weighted": 0.6322,
+            "recall_weighted": 0.72,
+            "f1_weighted": 0.673,
+            "test_samples": 100
+        }
+    },
+    "selected_model": "logistic_regression_balanced"
+}

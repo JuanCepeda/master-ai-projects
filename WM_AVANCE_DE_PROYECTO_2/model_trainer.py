@@ -8,6 +8,7 @@ from sklearn.decomposition import LatentDirichletAllocation
 from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score
 
 
 class ModelTrainer:
@@ -23,7 +24,7 @@ class ModelTrainer:
         self.classifier = LogisticRegression(max_iter=1000, class_weight="balanced", random_state=42)
 
     def train_sentiment_model(self, df: pd.DataFrame) -> dict:
-        """Entrena un modelo supervisado (Logistic Regression) para clasificar sentimiento."""
+        """Compara dos configuraciones y guarda como principal la de mayor F1 ponderado."""
         df_valid = df.dropna(subset=["clean_text", "rating_category"]).copy()
         df_valid = df_valid[df_valid["clean_text"].str.strip() != ""]
 
@@ -35,23 +36,72 @@ class ModelTrainer:
             X, y, test_size=0.20, random_state=42, stratify=y
         )
 
-        # Ajustar TF-IDF solo con datos de entrenamiento para evitar fuga de datos (data leakage)
-        X_train_vec = self.tfidf.fit_transform(X_train)
-        X_test_vec = self.tfidf.transform(X_test)
+        # Ambas configuraciones usan la misma partición para que la comparación sea justa.
+        configurations = {
+            "logistic_regression_balanced": {
+                "vectorizer": TfidfVectorizer(max_features=1000, ngram_range=(1, 2)),
+                "classifier": LogisticRegression(
+                    max_iter=1000, class_weight="balanced", random_state=42
+                ),
+            },
+            "logistic_regression_unbalanced": {
+                "vectorizer": TfidfVectorizer(max_features=1000, ngram_range=(1, 2)),
+                "classifier": LogisticRegression(max_iter=1000, random_state=42),
+            },
+        }
 
-        # Entrenar clasificador
-        self.classifier.fit(X_train_vec, y_train)
+        comparison = {}
+        trained = {}
+        for name, config in configurations.items():
+            vectorizer = config["vectorizer"]
+            classifier = config["classifier"]
+            X_train_vec = vectorizer.fit_transform(X_train)
+            X_test_vec = vectorizer.transform(X_test)
+            classifier.fit(X_train_vec, y_train)
+            y_pred = classifier.predict(X_test_vec)
 
-        # Guardar artefactos del modelo entrenado
+            comparison[name] = {
+                "accuracy": round(float(accuracy_score(y_test, y_pred)), 4),
+                "precision_weighted": round(float(precision_score(
+                    y_test, y_pred, average="weighted", zero_division=0
+                )), 4),
+                "recall_weighted": round(float(recall_score(
+                    y_test, y_pred, average="weighted", zero_division=0
+                )), 4),
+                "f1_weighted": round(float(f1_score(
+                    y_test, y_pred, average="weighted", zero_division=0
+                )), 4),
+                "test_samples": int(len(y_test)),
+            }
+            trained[name] = (vectorizer, classifier, X_test_vec, y_pred)
+            print(
+                f"{name}: accuracy={comparison[name]['accuracy']:.3f}, "
+                f"F1 ponderado={comparison[name]['f1_weighted']:.3f}"
+            )
+
+        best_name = max(comparison, key=lambda name: comparison[name]["f1_weighted"])
+        self.tfidf, self.classifier, X_test_vec, y_pred = trained[best_name]
+
+        # Guardar la comparación para evaluación, reporte y trazabilidad.
+        comparison_path = os.path.join(self.models_dir, "model_comparison.json")
+        with open(comparison_path, "w", encoding="utf-8") as f:
+            import json
+            json.dump({"configurations": comparison, "selected_model": best_name},
+                      f, indent=4, ensure_ascii=False)
+
+        # Guardar el modelo con mayor F1 ponderado para las siguientes etapas.
         joblib.dump(self.tfidf, os.path.join(self.models_dir, "tfidf_vectorizer.joblib"))
         joblib.dump(self.classifier, os.path.join(self.models_dir, "sentiment_logreg.joblib"))
-        print(f"Modelo de sentimiento y vectorizador guardados en: {self.models_dir}")
+        print(f"Configuración seleccionada por F1 ponderado: {best_name}")
+        print(f"Modelo y comparación guardados en: {self.models_dir}")
 
         return {
+            "model_comparison": comparison,
+            "selected_model": best_name,
             "X_test_text": X_test,
             "X_test_vec": X_test_vec,
             "y_test": y_test,
-            "y_pred": self.classifier.predict(X_test_vec),
+            "y_pred": y_pred,
         }
 
     def train_topic_model(self, df: pd.DataFrame, n_topics: int = 4, n_top_words: int = 6) -> list:
