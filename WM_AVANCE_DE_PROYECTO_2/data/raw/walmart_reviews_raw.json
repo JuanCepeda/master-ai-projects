@@ -16,6 +16,56 @@
           {
             "author": {
               "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id183782513"
+              },
+              "name": {
+                "label": "Blanquisisima"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-12-02T02:57:21-07:00"
+            },
+            "im:rating": {
+              "label": "1"
+            },
+            "im:version": {
+              "label": "26.41.1"
+            },
+            "id": {
+              "label": "14861571830"
+            },
+            "title": {
+              "label": "Ya no guarda mis datos No deja comprar"
+            },
+            "content": {
+              "label": "Pago membresía pero la app ya no me guarda mis datos y no puedo usarla. No hace click para comprar",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
+          {
+            "author": {
+              "uri": {
                 "label": "https://itunes.apple.com/mx/reviews/id1761466419"
               },
               "name": {
@@ -2462,60 +2512,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id1118409932"
-              },
-              "name": {
-                "label": "Lc_Megchún"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-11-18T00:45:21-07:00"
-            },
-            "im:rating": {
-              "label": "5"
-            },
-            "im:version": {
-              "label": "26.41.1"
-            },
-            "id": {
-              "label": "14804038654"
-            },
-            "title": {
-              "label": "Opinión de la app"
-            },
-            "content": {
-              "label": "Excelente app",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:24-07:00"
+          "label": "2026-12-04T13:04:19-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -2585,6 +2585,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id1118409932"
+              },
+              "name": {
+                "label": "Lc_Megchún"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-11-18T00:45:21-07:00"
+            },
+            "im:rating": {
+              "label": "5"
+            },
+            "im:version": {
+              "label": "26.41.1"
+            },
+            "id": {
+              "label": "14804038654"
+            },
+            "title": {
+              "label": "Opinión de la app"
+            },
+            "content": {
+              "label": "Excelente app",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -5034,60 +5084,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id461272482"
-              },
-              "name": {
-                "label": "Transpais"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-11-07T13:14:42-07:00"
-            },
-            "im:rating": {
-              "label": "5"
-            },
-            "im:version": {
-              "label": "26.41.1"
-            },
-            "id": {
-              "label": "14763139037"
-            },
-            "title": {
-              "label": "Excelente"
-            },
-            "content": {
-              "label": "Muy buena aplicación y precios",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:25-07:00"
+          "label": "2026-12-04T13:04:19-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -5157,6 +5157,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id461272482"
+              },
+              "name": {
+                "label": "Transpais"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-11-07T13:14:42-07:00"
+            },
+            "im:rating": {
+              "label": "5"
+            },
+            "im:version": {
+              "label": "26.41.1"
+            },
+            "id": {
+              "label": "14763139037"
+            },
+            "title": {
+              "label": "Excelente"
+            },
+            "content": {
+              "label": "Muy buena aplicación y precios",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -7606,60 +7656,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id369858550"
-              },
-              "name": {
-                "label": "Oyente asidua"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-10-30T13:50:45-07:00"
-            },
-            "im:rating": {
-              "label": "1"
-            },
-            "im:version": {
-              "label": "26.41.1"
-            },
-            "id": {
-              "label": "14731071409"
-            },
-            "title": {
-              "label": "AYUDA"
-            },
-            "content": {
-              "label": "Dejo de funcionar, aparece que no entregan a mi domicilio siendo que llevo 2 años pidiéndolo así. \nYa la desinstalé y la volví a instalar y sigue igual.\nFui a la tienda a preguntar y dicen no han quitado las entregas a mi colonia. O sea que es problema de la aplicación!!!!",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:25-07:00"
+          "label": "2026-12-04T13:04:20-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -7729,6 +7729,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id369858550"
+              },
+              "name": {
+                "label": "Oyente asidua"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-10-30T13:50:45-07:00"
+            },
+            "im:rating": {
+              "label": "1"
+            },
+            "im:version": {
+              "label": "26.41.1"
+            },
+            "id": {
+              "label": "14731071409"
+            },
+            "title": {
+              "label": "AYUDA"
+            },
+            "content": {
+              "label": "Dejo de funcionar, aparece que no entregan a mi domicilio siendo que llevo 2 años pidiéndolo así. \nYa la desinstalé y la volví a instalar y sigue igual.\nFui a la tienda a preguntar y dicen no han quitado las entregas a mi colonia. O sea que es problema de la aplicación!!!!",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -10178,60 +10228,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id1326743289"
-              },
-              "name": {
-                "label": "kikgyuhk"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-10-19T15:48:09-07:00"
-            },
-            "im:rating": {
-              "label": "1"
-            },
-            "im:version": {
-              "label": "26.39"
-            },
-            "id": {
-              "label": "14687168009"
-            },
-            "title": {
-              "label": "complican"
-            },
-            "content": {
-              "label": "muy complicado para personas que no manejan la tecnología, de verdad que poca empatía",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:26-07:00"
+          "label": "2026-12-04T13:04:20-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -10301,6 +10301,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id1326743289"
+              },
+              "name": {
+                "label": "kikgyuhk"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-10-19T15:48:09-07:00"
+            },
+            "im:rating": {
+              "label": "1"
+            },
+            "im:version": {
+              "label": "26.39"
+            },
+            "id": {
+              "label": "14687168009"
+            },
+            "title": {
+              "label": "complican"
+            },
+            "content": {
+              "label": "muy complicado para personas que no manejan la tecnología, de verdad que poca empatía",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -12750,60 +12800,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id650642411"
-              },
-              "name": {
-                "label": "MEZMCS"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-10-09T22:14:24-07:00"
-            },
-            "im:rating": {
-              "label": "3"
-            },
-            "im:version": {
-              "label": "26.38"
-            },
-            "id": {
-              "label": "14648477704"
-            },
-            "title": {
-              "label": "Pago"
-            },
-            "content": {
-              "label": "Prefiero pago en efectivo, contra entrega y ya no lo permite",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:26-07:00"
+          "label": "2026-12-04T13:04:21-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -12873,6 +12873,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id650642411"
+              },
+              "name": {
+                "label": "MEZMCS"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-10-09T22:14:24-07:00"
+            },
+            "im:rating": {
+              "label": "3"
+            },
+            "im:version": {
+              "label": "26.38"
+            },
+            "id": {
+              "label": "14648477704"
+            },
+            "title": {
+              "label": "Pago"
+            },
+            "content": {
+              "label": "Prefiero pago en efectivo, contra entrega y ya no lo permite",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -15322,60 +15372,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id356060168"
-              },
-              "name": {
-                "label": "MeMithoO Jekyll"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-09-29T10:49:10-07:00"
-            },
-            "im:rating": {
-              "label": "5"
-            },
-            "im:version": {
-              "label": "26.36"
-            },
-            "id": {
-              "label": "14608015264"
-            },
-            "title": {
-              "label": "Buena atención"
-            },
-            "content": {
-              "label": "Se me hace más fácil pedir por la app",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:27-07:00"
+          "label": "2026-12-04T13:04:21-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -15445,6 +15445,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id356060168"
+              },
+              "name": {
+                "label": "MeMithoO Jekyll"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-09-29T10:49:10-07:00"
+            },
+            "im:rating": {
+              "label": "5"
+            },
+            "im:version": {
+              "label": "26.36"
+            },
+            "id": {
+              "label": "14608015264"
+            },
+            "title": {
+              "label": "Buena atención"
+            },
+            "content": {
+              "label": "Se me hace más fácil pedir por la app",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -17894,60 +17944,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id683390885"
-              },
-              "name": {
-                "label": "Mamá soluciona"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-09-20T10:12:12-07:00"
-            },
-            "im:rating": {
-              "label": "5"
-            },
-            "im:version": {
-              "label": "26.34"
-            },
-            "id": {
-              "label": "14573091985"
-            },
-            "title": {
-              "label": "Me saca de apuros"
-            },
-            "content": {
-              "label": "Me encanta que siempre pasa que olvidas algo del súper y en la app encontré como resolverlo rápido y fácil",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:28-07:00"
+          "label": "2026-12-04T13:04:22-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -18017,6 +18017,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id683390885"
+              },
+              "name": {
+                "label": "Mamá soluciona"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-09-20T10:12:12-07:00"
+            },
+            "im:rating": {
+              "label": "5"
+            },
+            "im:version": {
+              "label": "26.34"
+            },
+            "id": {
+              "label": "14573091985"
+            },
+            "title": {
+              "label": "Me saca de apuros"
+            },
+            "content": {
+              "label": "Me encanta que siempre pasa que olvidas algo del súper y en la app encontré como resolverlo rápido y fácil",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -20466,60 +20516,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id1818658403"
-              },
-              "name": {
-                "label": "Titilii"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-09-12T07:47:27-07:00"
-            },
-            "im:rating": {
-              "label": "5"
-            },
-            "im:version": {
-              "label": "26.34"
-            },
-            "id": {
-              "label": "14541302850"
-            },
-            "title": {
-              "label": "Super app"
-            },
-            "content": {
-              "label": "Siempre encuentro todo y la app intuitiva y fácil de usar felicidades al team tecnico de walmart",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:28-07:00"
+          "label": "2026-12-04T13:04:23-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -20589,6 +20589,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id1818658403"
+              },
+              "name": {
+                "label": "Titilii"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-09-12T07:47:27-07:00"
+            },
+            "im:rating": {
+              "label": "5"
+            },
+            "im:version": {
+              "label": "26.34"
+            },
+            "id": {
+              "label": "14541302850"
+            },
+            "title": {
+              "label": "Super app"
+            },
+            "content": {
+              "label": "Siempre encuentro todo y la app intuitiva y fácil de usar felicidades al team tecnico de walmart",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -23038,60 +23088,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id1825500369"
-              },
-              "name": {
-                "label": "Walmart.153"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-09-01T18:50:40-07:00"
-            },
-            "im:rating": {
-              "label": "5"
-            },
-            "im:version": {
-              "label": "26.32"
-            },
-            "id": {
-              "label": "14500044527"
-            },
-            "title": {
-              "label": "Los mejores sin duda"
-            },
-            "content": {
-              "label": "Muy buenos precios todo super facil de encontrar",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:29-07:00"
+          "label": "2026-12-04T13:04:23-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."
@@ -23161,6 +23161,56 @@
           }
         },
         "entry": [
+          {
+            "author": {
+              "uri": {
+                "label": "https://itunes.apple.com/mx/reviews/id1825500369"
+              },
+              "name": {
+                "label": "Walmart.153"
+              },
+              "label": ""
+            },
+            "updated": {
+              "label": "2026-09-01T18:50:40-07:00"
+            },
+            "im:rating": {
+              "label": "5"
+            },
+            "im:version": {
+              "label": "26.32"
+            },
+            "id": {
+              "label": "14500044527"
+            },
+            "title": {
+              "label": "Los mejores sin duda"
+            },
+            "content": {
+              "label": "Muy buenos precios todo super facil de encontrar",
+              "attributes": {
+                "type": "text"
+              }
+            },
+            "link": {
+              "attributes": {
+                "rel": "related",
+                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
+              }
+            },
+            "im:voteSum": {
+              "label": "0"
+            },
+            "im:contentType": {
+              "attributes": {
+                "term": "Application",
+                "label": "Aplicación"
+              }
+            },
+            "im:voteCount": {
+              "label": "0"
+            }
+          },
           {
             "author": {
               "uri": {
@@ -25610,60 +25660,10 @@
             "im:voteCount": {
               "label": "0"
             }
-          },
-          {
-            "author": {
-              "uri": {
-                "label": "https://itunes.apple.com/mx/reviews/id1900808439"
-              },
-              "name": {
-                "label": "nananananghhsh"
-              },
-              "label": ""
-            },
-            "updated": {
-              "label": "2026-08-23T18:04:44-07:00"
-            },
-            "im:rating": {
-              "label": "1"
-            },
-            "im:version": {
-              "label": "26.31"
-            },
-            "id": {
-              "label": "14464592143"
-            },
-            "title": {
-              "label": "ratas"
-            },
-            "content": {
-              "label": "roban, atencion a clientes es solo AI negando todo",
-              "attributes": {
-                "type": "text"
-              }
-            },
-            "link": {
-              "attributes": {
-                "rel": "related",
-                "href": "https://itunes.apple.com/mx/review?id=823947897&type=Purple%20Software"
-              }
-            },
-            "im:voteSum": {
-              "label": "0"
-            },
-            "im:contentType": {
-              "attributes": {
-                "term": "Application",
-                "label": "Aplicación"
-              }
-            },
-            "im:voteCount": {
-              "label": "0"
-            }
           }
         ],
         "updated": {
-          "label": "2026-12-03T12:25:29-07:00"
+          "label": "2026-12-04T13:04:24-07:00"
         },
         "rights": {
           "label": "Copyright 2008 Apple Inc."

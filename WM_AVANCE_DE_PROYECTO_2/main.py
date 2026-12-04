@@ -26,9 +26,13 @@ def run_pipeline():
     raw_path = os.path.join(base_dir, "data", "raw", "walmart_reviews_raw.csv")
     os.makedirs(os.path.dirname(raw_path), exist_ok=True)
     
-    # Si ya existe un CSV crudo local lo reutiliza; si no, consulta la API RSS
+    # Descarga el JSON original de cada página y prepara el DataFrame del pipeline.
     loader = DataLoader(app_id="823947897", country="mx")
-    df_raw = loader.fetch_reviews(max_pages=10)
+    _, df_raw = loader.download_all_reviews_json(
+        file_name="walmart_reviews_raw.json",
+        folder="data/raw",
+        max_pages=10,
+    )
     if df_raw.empty and os.path.exists(raw_path):
         print("Usando respaldo local existente en data/raw/...")
         df_raw = pd.read_csv(raw_path)
